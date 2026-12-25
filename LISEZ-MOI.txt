@@ -1,0 +1,5 @@
+MISE A JOUR
+1) Apps Script : remplacer le code par google-script.gs, remettre votre code secret.
+   Utiliser une feuille VIDE (les colonnes ont changé). Déployer > Gérer les déploiements > Modifier > Nouvelle version.
+2) GitHub : Add file > Upload files > glisser tout le contenu de ce dossier > Commit. Vercel redéploie seul.
+Local : créer .env avec VITE_SHEET_URL=..., puis npm install et npm run dev.
